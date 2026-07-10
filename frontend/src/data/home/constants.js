@@ -3,7 +3,7 @@ import Multiplier2 from '../../assets/videos/multiplier_2.MP4'
 import Multiplier3 from '../../assets/videos/multiplier_3.MP4'
 import Multiplier4 from '../../assets/videos/multiplier_4.MP4'
 import Multiplier5 from '../../assets/videos/multiplier_5.MP4'
-import whoForBg from '../../assets/images/wave.png'
+import whoForBg from '../../assets/images/Wave.png'
 
 // ── Hero ──
 export const HERO = {
