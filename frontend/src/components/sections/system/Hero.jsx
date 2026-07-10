@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "../../../lib/useGSAP";
-import heroVideo from "../../../assets/videos/systemHeroVid.mp4";
+import heroVideo from "../../../assets/videos/systemHeroVId.mp4";
 import useIsMobile from "../../../lib/useIsMobile";
 
 export default function SystemHero() {
